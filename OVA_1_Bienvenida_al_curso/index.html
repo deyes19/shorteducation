@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OVA 1 | Bienvenida al curso</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="hero">
+    <div class="brandline"><span class="logo-slot"><img class="brand-logo" src="../references/cintia-logo.webp" alt="Logo CINTIA"></span><span>OVA 1 · Presentación del curso</span></div>
+    <h1>NotebookLM como apoyo al estudio universitario</h1>
+    <p class="lead">Reconoce tus hábitos actuales de estudio y comprende cómo usar NotebookLM como acompañante académico, sin reemplazar tu lectura crítica ni tu producción propia.</p>
+    <div class="meta-grid">
+      <div><strong>Propósito</strong><span>Iniciar el curso con sentido académico y ético.</span></div>
+      <div><strong>Resultado</strong><span>Identificar hábitos de estudio y oportunidades de mejora.</span></div>
+      <div><strong>Evidencia</strong><span>Diagnóstico, perfil y compromiso breve.</span></div>
+    </div>
+  </header>
+
+  <main id="contenido" class="layout">
+    <aside class="toc" aria-label="Navegación del OVA">
+      <a href="#reto">Reto universitario</a>
+      <a href="#diagnostico">Diagnóstico</a>
+      <a href="#etica">Uso responsable</a>
+      <a href="#evaluacion">Mini evaluación</a>
+      <a href="#moodle">Moodle</a>
+    </aside>
+
+    <section class="content">
+      <article id="reto" class="card">
+        <p class="eyebrow">Contexto</p>
+        <h2>Estudiar en la universidad exige método</h2>
+        <p>Al iniciar la vida universitaria, muchos estudiantes reciben lecturas extensas, guías, diapositivas y orientaciones que deben organizar por cuenta propia. No basta con buscar una respuesta rápida: se necesita leer, seleccionar información, contrastar ideas y producir explicaciones propias.</p>
+        <div class="two-col">
+          <div>
+            <h3>Hábitos que se fortalecen</h3>
+            <ul class="check-list">
+              <li>Leer orientaciones antes de iniciar una actividad.</li>
+              <li>Tomar apuntes con palabras propias.</li>
+              <li>Formular preguntas cuando una lectura no es clara.</li>
+              <li>Organizar fuentes por asignatura, tema y fecha.</li>
+              <li>Preparar parciales con anticipación.</li>
+            </ul>
+          </div>
+          <div class="callout">
+            <h3>Idea central</h3>
+            <p>NotebookLM puede apoyar la organización, la comprensión y el repaso, pero el criterio académico siempre pertenece al estudiante.</p>
+          </div>
+        </div>
+      </article>
+
+      <article id="diagnostico" class="card">
+        <p class="eyebrow">Actividad interactiva</p>
+        <h2>Diagnóstico inicial de hábitos</h2>
+        <p>Marca la frecuencia con la que realizas cada acción. Al finalizar recibirás un perfil orientativo y una recomendación concreta.</p>
+        <form id="habitForm" class="activity-form">
+          <fieldset class="scale-item"><legend>Leo las orientaciones del docente antes de iniciar una actividad.</legend><label><input type="radio" name="h1" value="0"> Nunca</label><label><input type="radio" name="h1" value="1"> A veces</label><label><input type="radio" name="h1" value="2"> Casi siempre</label><label><input type="radio" name="h1" value="3"> Siempre</label></fieldset>
+          <fieldset class="scale-item"><legend>Tomo apuntes con mis propias palabras mientras estudio.</legend><label><input type="radio" name="h2" value="0"> Nunca</label><label><input type="radio" name="h2" value="1"> A veces</label><label><input type="radio" name="h2" value="2"> Casi siempre</label><label><input type="radio" name="h2" value="3"> Siempre</label></fieldset>
+          <fieldset class="scale-item"><legend>Formulo preguntas cuando no comprendo una lectura.</legend><label><input type="radio" name="h3" value="0"> Nunca</label><label><input type="radio" name="h3" value="1"> A veces</label><label><input type="radio" name="h3" value="2"> Casi siempre</label><label><input type="radio" name="h3" value="3"> Siempre</label></fieldset>
+          <fieldset class="scale-item"><legend>Organizo mis materiales por asignatura, tema o fecha.</legend><label><input type="radio" name="h4" value="0"> Nunca</label><label><input type="radio" name="h4" value="1"> A veces</label><label><input type="radio" name="h4" value="2"> Casi siempre</label><label><input type="radio" name="h4" value="3"> Siempre</label></fieldset>
+          <fieldset class="scale-item"><legend>Verifico la fuente original antes de aceptar una respuesta generada por IA.</legend><label><input type="radio" name="h5" value="0"> Nunca</label><label><input type="radio" name="h5" value="1"> A veces</label><label><input type="radio" name="h5" value="2"> Casi siempre</label><label><input type="radio" name="h5" value="3"> Siempre</label></fieldset>
+          <button class="button" type="submit">Ver mi perfil</button>
+        </form>
+        <div id="habitResult" class="result" aria-live="polite"></div>
+      </article>
+
+      <article id="etica" class="card accent-card">
+        <p class="eyebrow">Reflexión ética</p>
+        <h2>Usar NotebookLM para estudiar mejor, no para pensar menos</h2>
+        <p>Un uso responsable implica revisar la fuente original, reconocer límites, escribir con voz propia y pedir orientación cuando la respuesta de la herramienta no sea suficiente. Copiar sin comprender reduce el aprendizaje y puede afectar la integridad académica.</p>
+        <label for="reflection"><strong>Compromiso personal</strong></label>
+        <textarea id="reflection" rows="4" placeholder="Esta semana fortaleceré el hábito de... mediante..."></textarea>
+      </article>
+
+      <article id="evaluacion" class="card">
+        <p class="eyebrow">Mini evaluación</p>
+        <h2>Verificación de aprendizaje</h2>
+        <form id="quizForm" class="quiz-form">
+          <fieldset data-answer="c"><legend>1. ¿Cuál afirmación representa un uso adecuado de NotebookLM?</legend><label><input type="radio" name="q1" value="a"> Copiar directamente las respuestas.</label><label><input type="radio" name="q1" value="b"> Evitar leer los textos.</label><label><input type="radio" name="q1" value="c"> Apoyar la comprensión, contraste y organización de fuentes.</label><label><input type="radio" name="q1" value="d"> Reemplazar la orientación docente.</label><p class="feedback" data-ok="Correcto: la herramienta acompaña el estudio." data-bad="Revisa: NotebookLM no reemplaza la lectura ni al docente."></p></fieldset>
+          <fieldset data-answer="b"><legend>2. ¿Qué hábito es clave antes de pedir un resumen?</legend><label><input type="radio" name="q2" value="a"> Cargar cualquier archivo.</label><label><input type="radio" name="q2" value="b"> Verificar que la fuente sea pertinente.</label><label><input type="radio" name="q2" value="c"> Pedir respuestas largas sin leerlas.</label><label><input type="radio" name="q2" value="d"> Evitar apuntes propios.</label><p class="feedback" data-ok="Correcto: la pertinencia de la fuente mejora el aprendizaje." data-bad="Primero verifica que el documento corresponda a la asignatura."></p></fieldset>
+          <fieldset data-answer="a"><legend>3. ¿Qué demuestra responsabilidad académica?</legend><label><input type="radio" name="q3" value="a"> Revisar la respuesta con el documento original.</label><label><input type="radio" name="q3" value="b"> Entregar el primer texto generado.</label><label><input type="radio" name="q3" value="c"> Usar IA para no asistir a clase.</label><label><input type="radio" name="q3" value="d"> Copiar sin citar.</label><p class="feedback" data-ok="Correcto: contrastar es parte del aprendizaje." data-bad="La responsabilidad exige verificar y comprender."></p></fieldset>
+          <fieldset data-answer="b"><legend>4. ¿Qué competencia se fortalecerá en el curso?</legend><label><input type="radio" name="q4" value="a"> Dependencia total de respuestas automáticas.</label><label><input type="radio" name="q4" value="b"> Lectura crítica y organización de fuentes.</label><label><input type="radio" name="q4" value="c"> Eliminación de la escritura propia.</label><label><input type="radio" name="q4" value="d"> Sustitución de indicaciones docentes.</label><p class="feedback" data-ok="Correcto: ese es el eje académico del curso." data-bad="El curso busca autonomía, no dependencia."></p></fieldset>
+          <fieldset data-answer="b"><legend>5. Si una respuesta parece confusa, ¿qué debes hacer?</legend><label><input type="radio" name="q5" value="a"> Aceptarla sin revisar.</label><label><input type="radio" name="q5" value="b"> Compararla con la fuente, reformular y pedir orientación si es necesario.</label><label><input type="radio" name="q5" value="c"> Borrar la fuente sin criterio.</label><label><input type="radio" name="q5" value="d"> Copiarla antes de olvidarla.</label><p class="feedback" data-ok="Correcto: revisar y reformular mejora la comprensión." data-bad="Una respuesta confusa requiere verificación y ajustes."></p></fieldset>
+          <button class="button" type="submit">Calificar evaluación</button>
+        </form>
+        <div id="quizResult" class="result" aria-live="polite"></div>
+      </article>
+
+      <article id="moodle" class="card">
+        <p class="eyebrow">Texto listo para Moodle</p>
+        <h2>Actividad inicial: Diagnóstico de hábitos de estudio</h2>
+        <p id="moodleText">Ingresa al OVA de bienvenida, responde el diagnóstico interactivo y toma una captura del resultado. Luego escribe en Moodle un compromiso indicando qué hábito de estudio deseas fortalecer, qué acción realizarás esta semana y cómo usarás NotebookLM como apoyo sin reemplazar tu lectura crítica.</p>
+        <button class="button secondary" type="button" data-copy="#moodleText">Copiar texto</button>
+      </article>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
