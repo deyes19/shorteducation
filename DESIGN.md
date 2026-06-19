@@ -78,3 +78,53 @@ Sistema base para siete Objetos Virtuales de Aprendizaje sobre NotebookLM como h
 - Cada carpeta incluye `index.html`, `styles.css`, `script.js`, `README.md` y la propuesta instruccional.
 - OVA 1 actúa como patrón visual con controles EDITMODE: `primaryColor`, `accentColor`, `cardRadius`, `density`.
 - Mantener HTML/CSS/JS puro y funcionamiento offline salvo enlaces externos deliberados.
+
+
+
+## Patrón actualizado: misión gamificada evaluable
+
+Cada OVA debe incluir una sección `Reto gamificado evaluable` antes del bloque Moodle. Esta sección usa una narrativa de misión, tres rondas de decisión, checklist de evidencia, bitácora escrita y resultado con puntaje e insignia. El objetivo es desplazar la evaluación desde bancos de preguntas o selecciones múltiples superficiales hacia decisiones contextualizadas que permitan valorar criterio académico, verificación de fuentes, planeación y ética.
+
+### Componentes del patrón
+
+- `game-card`: tarjeta destacada con franja de color y fondo suave.
+- `mission-form`: formulario evaluable con retroalimentación inmediata.
+- `mission-step`: ronda de decisión con alternativas de distinto valor pedagógico.
+- `evidence-box`: checklist de evidencia observable para Moodle.
+- `mission-result`: resultado con puntaje formativo, barra de avance, estado de insignia y recomendación.
+
+### Regla de evaluación
+
+La misión se considera lograda cuando el estudiante alcanza el puntaje mínimo de decisiones, marca al menos una evidencia real y escribe una bitácora suficientemente desarrollada. Este resultado puede capturarse o copiarse como evidencia dentro de Moodle.
+
+
+## Patrón actualizado: presentación interactiva 3D
+
+- Los OVA se presentan como una experiencia tipo presentación 3D sobria: una diapositiva activa visible, navegación clara, flechas de teclado, indicador de avance y profundidad visual sin transparencias laterales que afecten lectura.
+- El contenido ocupa el centro de la experiencia: cada OVA desarrolla situación universitaria, modelo de aprendizaje, decisiones críticas y cierre de evidencia antes de cualquier actividad evaluable.
+- La actividad principal aparece debajo de la presentación y después de una franja de avance: primero diapositiva legible, luego progreso/navegación, y finalmente juego evaluable con instrucciones claras.
+- Se mantiene accesibilidad: botones reales, navegación por teclado, contraste, reducción de movimiento y texto alternativo del logo CINTIA.
+- Archivos compartidos del patrón: `shared/ova-3d.css` y `shared/ova-3d.js`. Cada OVA conserva su carpeta independiente y carga el patrón sin frameworks.
+
+## Controles EDITMODE vigentes
+
+- `deckDepth`: intensidad de profundidad 3D.
+- `slideScale`: escala visual de la diapositiva activa.
+- `motionSpeed`: velocidad de transición.
+- `panelGlow`: brillo ambiental del escenario 3D.
+- `stageRadius`: redondeo del escenario principal.
+- `contentSize`: escala de lectura para títulos, párrafos y tarjetas internas.
+
+
+
+## Actividades evaluables variadas
+
+- No repetir el mismo juego en todos los OVA: cada actividad debe responder al propósito didáctico del módulo.
+- OVA 1 usa reto de preguntas con tiempo para diagnosticar decisiones iniciales de uso responsable.
+- OVA 2 usa ordenamiento de ruta para evaluar secuencia metodológica.
+- OVA 3 usa sopa de letras para reconocer vocabulario operativo del cuaderno académico.
+- OVA 4 usa clasificación de preguntas para fortalecer lectura activa.
+- OVA 5 mantiene relacionar conceptos cuando el objetivo sea conectar recurso y uso.
+- OVA 6 usa checklist inspector para distinguir evidencias válidas de pistas débiles.
+- OVA 7 usa escenarios de transferencia para aplicar el método en nuevas asignaturas.
+- Todas las actividades permanecen debajo de la presentación, con instrucciones, puntaje, bitácora y evidencia copiable para Moodle.

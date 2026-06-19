@@ -25,7 +25,7 @@
       <a href="#diagnostico">Diagnóstico</a>
       <a href="#etica">Uso responsable</a>
       <a href="#evaluacion">Mini evaluación</a>
-      <a href="#moodle">Moodle</a>
+      <a href="#mision">Misión</a><a href="#moodle">Moodle</a>
     </aside>
 
     <section class="content">
@@ -86,6 +86,21 @@
           <button class="button" type="submit">Calificar evaluación</button>
         </form>
         <div id="quizResult" class="result" aria-live="polite"></div>
+      </article>
+
+      <article id="mision" class="card game-card">
+        <p class="eyebrow">Reto gamificado evaluable</p>
+        <h2>Misión 1: Explorador académico responsable</h2>
+        <p>Imagina que vas a iniciar un semestre con tres asignaturas exigentes. Tu misión es tomar decisiones para no usar NotebookLM como atajo, sino como apoyo para leer, preguntar y verificar. Cada decisión suma puntos de criterio académico.</p>
+        <form class="mission-form" data-badge="Explorador responsable" data-pass="8" data-max="12">
+          <fieldset class="mission-step"><legend>Decisión 1 · Primer contacto con una lectura difícil</legend><label><input type="radio" name="m1" value="4"> Leo el título, reviso subtítulos, marco dudas y luego uso NotebookLM para aclararlas.</label><label><input type="radio" name="m1" value="2"> Pido un resumen y después reviso solo las partes que no entiendo.</label><label><input type="radio" name="m1" value="0"> Copio la explicación generada sin mirar el documento original.</label></fieldset>
+          <fieldset class="mission-step"><legend>Decisión 2 · Respuesta que parece incompleta</legend><label><input type="radio" name="m2" value="4"> Comparo la respuesta con la fuente, reformulo la pregunta y anoto qué falta.</label><label><input type="radio" name="m2" value="1"> Cambio de tema para avanzar más rápido.</label><label><input type="radio" name="m2" value="0"> La entrego porque la herramienta “debe saber”.</label></fieldset>
+          <fieldset class="mission-step"><legend>Decisión 3 · Preparación para parcial</legend><label><input type="radio" name="m3" value="4"> Construyo una lista de conceptos, ejemplos y preguntas propias para practicar.</label><label><input type="radio" name="m3" value="2"> Memorizo solo el resumen automático.</label><label><input type="radio" name="m3" value="0"> Espero a la noche anterior para pedir todo resuelto.</label></fieldset>
+          <div class="evidence-box"><strong>Evidencia de misión</strong><label><input type="checkbox" name="evidence"> Escribí una regla personal para usar NotebookLM con ética.</label><label><input type="checkbox" name="evidence"> Identifiqué una acción concreta para verificar fuentes.</label></div>
+          <label><strong>Bitácora breve</strong><textarea name="reflection" rows="3" placeholder="Explica en 3 líneas cómo evitarás depender de respuestas automáticas..."></textarea></label>
+          <button class="button" type="submit">Evaluar misión</button>
+        </form>
+        <div class="mission-result result" aria-live="polite"></div>
       </article>
 
       <article id="moodle" class="card">

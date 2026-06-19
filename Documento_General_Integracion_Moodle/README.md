@@ -151,3 +151,48 @@ A partir de la revisión, cada OVA debe evitar quedar como una simple ficha info
 
 ## Próximo paso
 Revisar y aprobar las siete propuestas ampliadas. Una vez aprobadas, se generarán las carpetas finales de cada OVA con `index.html`, `styles.css`, `script.js` y `README.md`, manteniendo los documentos instruccionales como referencia editable.
+
+
+
+## Actualización pedagógica: presentación + juego evaluable
+
+A partir de la revisión docente, cada OVA separa claramente dos momentos: primero una **presentación interactiva 3D** con contenido amplio y legible; después una **actividad evaluable** ubicada debajo de la presentación. La actividad no aparece mezclada con las diapositivas para que el estudiante entienda primero qué debe aprender y luego qué debe practicar.
+
+### Criterios de evaluación sugeridos para Moodle
+
+- **Recorrido de contenido:** el estudiante debe navegar la presentación y reconocer ideas clave antes de jugar.
+- **Relación de conceptos:** el juego evalúa parejas correctas entre conceptos académicos y significados aplicados.
+- **Reflexión breve:** la respuesta escrita debe explicar cómo aplicará lo aprendido en una lectura, parcial, exposición o trabajo.
+- **Resultado copiable:** el sistema entrega puntaje, retroalimentación y texto de evidencia para pegar o adjuntar en Moodle.
+
+### Uso en el aula virtual
+
+El docente puede solicitar como entrega una captura del resultado del juego, la reflexión escrita y el texto de evidencia generado. Así la actividad queda evaluable sin depender de preguntas memorísticas ni de un banco aleatorio.
+
+
+## Actualización: formato presentación interactiva 3D
+
+Los siete OVA ahora se muestran como presentaciones interactivas 3D sobrias y legibles. Este formato prioriza el contenido mediante una diapositiva activa completamente visible, sin transparencias laterales, y deja la evaluación como un juego claro de relacionar conceptos ubicado debajo de la presentación.
+
+Para Moodle Cloud se debe conservar esta estructura al subir o comprimir el paquete:
+
+- cada carpeta `OVA_*` con su `index.html`, `styles.css`, `script.js` y `README.md`;
+- la carpeta `references/` con `cintia-logo.webp`;
+- la carpeta `shared/` con `ova-3d.css` y `ova-3d.js`.
+
+La evidencia evaluable de cada OVA se obtiene desde el panel lateral de la presentación: parejas correctas, diapositivas visitadas, reflexión escrita y resultado copiable para Moodle.
+
+
+## Actualización: actividades variadas por OVA
+
+Para evitar repetición, el motor compartido ahora presenta un juego distinto según el OVA:
+
+- OVA 1: reto de preguntas con tiempo para diagnosticar decisiones iniciales.
+- OVA 2: ordenamiento de la ruta de estudio.
+- OVA 3: sopa de letras con vocabulario clave del cuaderno académico.
+- OVA 4: clasificación de preguntas de lectura activa.
+- OVA 5: relacionar recurso de estudio y uso académico.
+- OVA 6: checklist inspector de evidencias válidas.
+- OVA 7: escenarios de transferencia a otras asignaturas.
+
+En todos los casos la actividad queda después de la presentación y del avance, con puntaje, bitácora breve y evidencia copiable para Moodle.
